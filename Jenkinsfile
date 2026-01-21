@@ -10,7 +10,8 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/your-username/your-repo.git'
+                git branch: 'main',
+                git 'https://github.com/rajeevSaini011/Flask-Jenkins-CICD-Python.git'
             }
         }
 
